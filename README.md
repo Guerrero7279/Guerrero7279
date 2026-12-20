@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good morning, I'm Guerrero7279 📷
 
-<!--
-**Guerrero7279/Guerrero7279** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · conversational Russian
 
-Here are some ideas to get you started:
+> Hey, I'm a hobbyist developer. Currently learning Go. Writes R.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Haskell, Lua, TypeScript, Julia, Ruby
+- Enjoys language learning and robotics
+- A firm believer in good documentation
+- 🧪 Exploring clean code
+- 🔨 Building a tool that scratches my own itch
+- 📚 Learning Scala and SQL
+- 🌱 Learning Hindi and Bulgarian
+- 💬 Ask me about automation
+- ⚡ Into birdwatching and climbing
+
+_Always happy to talk shop._
